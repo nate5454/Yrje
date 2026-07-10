@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
-import MapView, { Marker } from 'react-native-maps';
+import { MapView, Marker } from '../../components/AppMap';
 import * as Haptics from 'expo-haptics';
 import Button from '../../components/Button';
 import { Card, Row, Screen } from '../../components/UI';

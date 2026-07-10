@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import React, { useEffect, useMemo, useRef } from 'react';
-import { Animated, Platform, StyleSheet, Text, View } from 'react-native';
-import MapView, { Marker, Polyline } from 'react-native-maps';
+import { Animated, StyleSheet, Text, View } from 'react-native';
+import { MapView, Marker, Polyline } from '../../components/AppMap';
 import Button from '../../components/Button';
 import { TrackSteps, WasherRow } from '../../components/OrderBits';
 import { Row, Screen } from '../../components/UI';
@@ -63,7 +63,6 @@ export default function TrackingScreen({ navigation, route }: RootScreenProps<'T
           initialRegion={MAP_REGION}
           scrollEnabled={false}
           pitchEnabled={false}
-          {...(Platform.OS === 'web' ? {} : {})}
         >
           <Marker coordinate={HOME_COORD} title="You">
             <View style={styles.homePin}>
